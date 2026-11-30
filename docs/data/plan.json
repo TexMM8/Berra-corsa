@@ -1,9 +1,9 @@
 {
-  "aggiornato": "2026-11-23",
+  "aggiornato": "2026-11-30",
   "tipo": "mensile",
   "note": "",
   "carico_prossimo": "",
-  "riepilogo_settimana": "Nessuna attività Garmin registrata questa settimana e metriche vuote: non posso confrontare pianificato vs reale nel dettaglio. Mi baso sulle tue note (blocco CW24–27, scarico da CW27, gara CW29): mantengo la struttura ma allineo la 4ª settimana alla gara con tapering vero e giorno gara al Sabato.",
+  "riepilogo_settimana": "",
   "settimane": [
     {
       "Lun": "Workout (palestra)",
@@ -12,9 +12,7 @@
       "Gio": "Tempo 8km: 4km a 5:20–5:25",
       "Ven": "Pausa",
       "Sab": "Trail 13km, 300m D+",
-      "Dom": "Workout leggero",
-      "note": "Settimana di carico specifico: salite brevi + soglia per abituare gambe e FC al dislivello di gara.",
-      "carico_prossimo": "Carico alto, base per il picco in S2."
+      "Dom": "Workout leggero"
     },
     {
       "Lun": "Workout (palestra)",
@@ -23,31 +21,25 @@
       "Gio": "Corsa media 8–10km easy",
       "Ven": "Pausa",
       "Sab": "Simulazione gara 11–12km, 300m D+ (salite senza esplodere)",
-      "Dom": "Workout leggero",
-      "note": "Picco del blocco: simulazione gara per testare passo-obiettivo sul dislivello reale.",
-      "carico_prossimo": "Punto più duro del mese, poi inizia la discesa verso lo scarico."
+      "Dom": "Workout leggero"
     },
     {
       "Lun": "Workout (palestra)",
-      "Mar": "Salite + soglia 9km: 5×2' salita + 3×3' a 5:15 (ridurre a 4×2' se senti gambe pesanti)",
+      "Mar": "Salite + soglia 9km: 5×2' salita + 3×3' a 5:15",
       "Mer": "Workout (palestra)",
       "Gio": "Progressivo 9km: 6:15 → 5:45 → 5:30",
       "Ven": "Pausa",
       "Sab": "Trail specifico 12km, 250–300m D+",
-      "Dom": "Workout leggero (o riposo se affaticata)",
-      "note": "Inizio scarico reale: stesso stimolo di qualità ma volume e dislivello leggermente ridotti per assorbire il blocco CW24–27.",
-      "carico_prossimo": "Carico in discesa, priorità al recupero per arrivare fresca a S4."
+      "Dom": "Workout leggero"
     },
     {
-      "Lun": "Riposo o mobilità leggera",
-      "Mar": "800m: 4×800m a 4:50–5:00, rec 2' (ridotto da 6x)",
-      "Mer": "Workout leggero (palestra, no carichi pesanti)",
-      "Gio": "Easy 5km + 3×100m allunghi",
-      "Ven": "Riposo totale",
-      "Sab": "GARA 10km con dislivello (obiettivo: passo gara aggressivo sulle salite testate)",
-      "Dom": "Recupero attivo molto leggero o riposo",
-      "note": "Settimana di gara: taglio drastico di volume e intensità, mantengo solo attivazioni brevi per arrivare fresca e veloce in salita.",
-      "carico_prossimo": "Tapering completo verso CW29: freschezza > fatica."
+      "Lun": "Workout (palestra)",
+      "Mar": "800m: 6×800m a 4:50–5:00, rec 2'",
+      "Mer": "Workout (palestra)",
+      "Gio": "Easy 7km + 3×100m allunghi",
+      "Ven": "Pausa",
+      "Sab": "Trail fluido 10–11km, 200–250m D+ (inizio scarico)",
+      "Dom": "Workout leggero"
     }
   ]
 }
