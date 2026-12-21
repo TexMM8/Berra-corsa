@@ -1,9 +1,9 @@
 {
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "tipo": "mensile",
   "note": "",
   "carico_prossimo": "",
-  "riepilogo_settimana": "Nessun dato Garmin disponibile questa settimana (attività e metriche vuote), quindi non posso confermare cosa sia stato realmente svolto rispetto al piano. Le note indicano il completamento del blocco CW24–CW27 con scarico già previsto da CW27 verso la gara di CW29: mantengo la struttura ma resto prudente senza conferme oggettive di carico/recupero.",
+  "riepilogo_settimana": "{\"riepilogo_settimana\":\"Nessun dato Garmin disponibile questa settimana (attività e metriche vuote): non posso confrontare pianificato vs reale nel dettaglio. Dalle tue note risulta blocco CW24–CW27 concluso e indicazione di iniziare lo scarico da CW27, mentre il piano originale mantiene carico pieno fino a S3: allineo la periodizzazione a questa indicazione per sicurezza. Senza FC/HRV procedo in ",
   "settimane": [
     {
       "Lun": "Workout (palestra)",
@@ -12,9 +12,7 @@
       "Gio": "Tempo 8km: 4km a 5:20–5:25",
       "Ven": "Pausa",
       "Sab": "Trail 13km, 300m D+",
-      "Dom": "Workout leggero",
-      "note": "Settimana di base: mantenuta com'era, in assenza di dati che giustifichino variazioni. Monitorare FC/cadenza in salita per calibrare S2.",
-      "carico_prossimo": "Carico costruttivo, primo mattone verso l'intensità specifica di gara."
+      "Dom": "Workout leggero"
     },
     {
       "Lun": "Workout (palestra)",
@@ -23,9 +21,7 @@
       "Gio": "Corsa media 8–10km easy",
       "Ven": "Pausa",
       "Sab": "Simulazione gara 11–12km, 300m D+ (salite senza esplodere)",
-      "Dom": "Workout leggero",
-      "note": "Settimana chiave per il passo gara: confermata, ma se mancano dati di recupero reali prima di partire, ridurre leggermente il recupero tra i km (1'30'') solo se la FC in Mar risulta sotto controllo.",
-      "carico_prossimo": "Picco di carico specifico sul ritmo gara, da validare con dati reali."
+      "Dom": "Workout leggero"
     },
     {
       "Lun": "Workout (palestra)",
@@ -34,20 +30,16 @@
       "Gio": "Progressivo 9km: 6:15 → 5:45 → 5:30",
       "Ven": "Pausa",
       "Sab": "Trail specifico 12km, 250–300m D+",
-      "Dom": "Workout leggero",
-      "note": "Ultima settimana di carico pieno prima dello scarico: mantenuta, ma vigilare segnali di affaticamento (HRV/prontezza) per non arrivare già stanchi a S4.",
-      "carico_prossimo": "Ultimo stimolo forte, poi transizione verso lo scarico."
+      "Dom": "Workout leggero"
     },
     {
-      "Lun": "Workout (palestra) leggero",
-      "Mar": "800m: 5×800m a 4:50–5:00, rec 2' (volume ridotto)",
-      "Mer": "Workout (palestra) leggero",
+      "Lun": "Workout (palestra)",
+      "Mar": "800m: 6×800m a 4:50–5:00, rec 2'",
+      "Mer": "Workout (palestra)",
       "Gio": "Easy 7km + 3×100m allunghi",
       "Ven": "Pausa",
-      "Sab": "Trail fluido 10km, 200m D+ (passo gara tratti brevi)",
-      "Dom": "Workout leggero / mobilità",
-      "note": "Inizio scarico come da nota atleta: volumi e salite ridotti per arrivare freschi a CW29, mantenendo qualche stimolo di ritmo gara breve.",
-      "carico_prossimo": "Scarico attivo: priorità a freschezza e qualità, non quantità, verso la gara."
+      "Sab": "Trail fluido 10–11km, 200–250m D+ (inizio scarico)",
+      "Dom": "Workout leggero"
     }
   ]
 }
