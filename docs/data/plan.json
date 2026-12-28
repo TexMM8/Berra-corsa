@@ -1,45 +1,45 @@
 {
-  "aggiornato": "2026-12-21",
+  "aggiornato": "2026-12-28",
   "tipo": "mensile",
-  "note": "",
-  "carico_prossimo": "",
-  "riepilogo_settimana": "{\"riepilogo_settimana\":\"Nessun dato Garmin disponibile questa settimana (attività e metriche vuote): non posso confrontare pianificato vs reale nel dettaglio. Dalle tue note risulta blocco CW24–CW27 concluso e indicazione di iniziare lo scarico da CW27, mentre il piano originale mantiene carico pieno fino a S3: allineo la periodizzazione a questa indicazione per sicurezza. Senza FC/HRV procedo in ",
+  "note": "Senza dati Garmin reali non modifico sostanzialmente la struttura: mantengo specificità salite+soglia verso l'obiettivo e anticipo leggermente lo scarico in S4 riducendo volume/intensità per arrivare freschi a CW29. Verifica priorità: appena disponibili FC/HRV, valuteremo se servono ulteriori tagli.",
+  "carico_prossimo": "Progressione regolare S1→S3 su salite e soglia, poi scarico marcato in S4 per arrivare a CW29 con gambe fresche e capacità di tenere il passo gara sul dislivello.",
+  "riepilogo_settimana": "Nessun dato Garmin disponibile questa settimana (attività e metriche vuote): non posso confrontare pianificato vs reale né valutare FC/HRV/recupero. In assenza di segnali di affaticamento o salti noti, mantengo il piano come da programma ma resto prudente sulle intensità fino a nuovi dati.",
   "settimane": [
     {
       "Lun": "Workout (palestra)",
-      "Mar": "Salite corte 9km: 7×1' salita, rec in discesa",
+      "Mar": "Salite corte 9km: 7×1' salita Z3-Z4, rec in discesa controllata",
       "Mer": "Workout (palestra)",
-      "Gio": "Tempo 8km: 4km a 5:20–5:25",
+      "Gio": "Tempo 8km: 4km a 5:20–5:25, focus cadenza in salita",
       "Ven": "Pausa",
-      "Sab": "Trail 13km, 300m D+",
-      "Dom": "Workout leggero"
+      "Sab": "Trail 13km, 300m D+, passo gara su tratti pianeggianti",
+      "Dom": "Workout leggero / mobilità"
     },
     {
       "Lun": "Workout (palestra)",
       "Mar": "Ripetute 10km: 6×1km a 4:55–5:00, rec 2'",
       "Mer": "Workout (palestra)",
-      "Gio": "Corsa media 8–10km easy",
+      "Gio": "Corsa media 8–10km easy, FC sotto soglia aerobica",
       "Ven": "Pausa",
-      "Sab": "Simulazione gara 11–12km, 300m D+ (salite senza esplodere)",
+      "Sab": "Simulazione gara 11–12km, 300m D+ (gestione salite senza esplodere)",
       "Dom": "Workout leggero"
     },
     {
       "Lun": "Workout (palestra)",
       "Mar": "Salite + soglia 9km: 5×2' salita + 3×3' a 5:15",
       "Mer": "Workout (palestra)",
-      "Gio": "Progressivo 9km: 6:15 → 5:45 → 5:30",
+      "Gio": "Progressivo 9km: 6:15→5:45→5:30, ultimo km a ritmo gara",
       "Ven": "Pausa",
-      "Sab": "Trail specifico 12km, 250–300m D+",
+      "Sab": "Trail specifico 12km, 250–300m D+, simulare profilo gara",
       "Dom": "Workout leggero"
     },
     {
-      "Lun": "Workout (palestra)",
-      "Mar": "800m: 6×800m a 4:50–5:00, rec 2'",
-      "Mer": "Workout (palestra)",
-      "Gio": "Easy 7km + 3×100m allunghi",
+      "Lun": "Workout leggero (palestra ridotta, no carico pesante)",
+      "Mar": "800m: 5×800m a 4:50–5:00, rec 2' (volume -1 rep per scarico)",
+      "Mer": "Workout leggero (palestra)",
+      "Gio": "Easy 6km + 3×100m allunghi, sensazioni di freschezza",
       "Ven": "Pausa",
-      "Sab": "Trail fluido 10–11km, 200–250m D+ (inizio scarico)",
-      "Dom": "Workout leggero"
+      "Sab": "Trail fluido 8–9km, 150–200m D+, ritmo gara breve tratto finale",
+      "Dom": "Riposo attivo / cammino leggero"
     }
   ]
 }
